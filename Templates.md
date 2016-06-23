@@ -1,0 +1,1 @@
+Here's an example header and footer for a template: https://gist.github.com/ivarvong/d066ebd604cbb70121fb00e2202ca344
